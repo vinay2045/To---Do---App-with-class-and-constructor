@@ -1,0 +1,118 @@
+:root {
+    --bg: #ffffff;
+    --text: #000000;
+  }
+  
+  [data-theme="dark"] {
+    --bg: #121212;  /* dark gray, easier on eyes than pure black */
+    --text: #ffffff;
+  }
+  
+  body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s ease, color 0.3s ease;
+    font-family: Arial, sans-serif;
+  }
+  
+  input, textarea, button {
+    background-color: var(--bg);
+    color: var(--text);
+    
+  
+  }
+  .modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  }
+  
+  /* Modal Content/Box */
+  .modal-content {
+    background-color: var(--bg);
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+  }
+  
+  /* The Close Button */
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: var(--text);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  form{
+    display: flex;
+    align-items: flex-start;
+    margin-top: 2rem;
+    gap: 1rem;
+
+  }
+  body{
+    font-family: "JetBrains Mono", monospace;
+  }
+  input::placeholder,button ,textarea{
+    font-family: "JetBrains Mono", monospace;
+  }
+  input{
+    font-family: "JetBrains Mono", monospace;
+  }
+  button{
+    cursor: pointer;
+  }
+
+  .content{
+    display: flex;
+    gap: 2rem;
+  }
+  form{
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+ 
+
+  }
+  form input{
+    width: 500px;
+    height: 30px;
+    
+  }
+  form textarea{
+    width: 500px;
+    height: 300px;
+    padding: .2rem;
+  }
+  main{
+    padding: 1rem;
+  }
+
+  .blogs{
+    display: flex;
+  flex-direction: column;
+  width: 900px;
+    gap: 2rem;
+
+    margin-top: 2rem;
+  }
+  .blog-item{
+    border: 1px solid var(--text);
+    height: auto;
+    padding: 2rem;
+  }
+  
